@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\BasaDatos_01\\Proyecto\\reserva_proyecto\\reserva_turisticas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71DF5E3D-B707-402F-A4EE-0E482943BF2A}|reserva_turisticas\\reserva_turisticas.csproj|c:\\basadatos_01\\proyecto\\reserva_proyecto\\reserva_turisticas\\reserva_turisticas\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71DF5E3D-B707-402F-A4EE-0E482943BF2A}|reserva_turisticas\\reserva_turisticas.csproj|solutionrelative:reserva_turisticas\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\BasaDatos_01\\Proyecto\\reserva_proyecto\\reserva_turisticas\\reserva_turisticas\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "reserva_turisticas\\Services\\AuthService.cs",
+              "ToolTip": "C:\\BasaDatos_01\\Proyecto\\reserva_proyecto\\reserva_turisticas\\reserva_turisticas\\Services\\AuthService.cs",
+              "RelativeToolTip": "reserva_turisticas\\Services\\AuthService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:22:52.408Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
